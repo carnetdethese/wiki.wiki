@@ -1,0 +1,1 @@
+Guide rédigé par des doctorant•es. L'Université ne peut être tenue responsable pour les informations et propos partagés ici. 
